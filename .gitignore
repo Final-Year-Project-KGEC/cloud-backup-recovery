@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+*.egg-info/
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Backups
+backups/
+restored/
+
+# Secrets
+service_account.json
+.env
